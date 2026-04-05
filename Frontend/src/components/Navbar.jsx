@@ -5,6 +5,7 @@ import {
   Sun, Moon, User, ShieldCheck, TrendingUp, ChevronDown
 } from "lucide-react";
 import logo from "../assets/logo.png";
+import logodark from "../assets/logodark.png";
 const tabs = [
   { id: "dashboard", label: "Dashboard", icon: LayoutDashboard },
   { id: "transactions", label: "Transactions", icon: ArrowLeftRight },
@@ -42,12 +43,16 @@ export default function Navbar() {
             </div>
           </div> */}
 
-  <div className="flex items-center gap-2 select-none">
+<div className="flex items-center gap-2 select-none">
   <img
-    src={logo}
-    alt="FinTrack Logo"
-    className="h-15 md:h-15 w-auto object-contain"
-  />
+  src={dark ? logodark : logo}
+  alt="FinTrack Logo"
+  className="h-15 md:h-15 w-auto object-contain"
+  style={{
+    mixBlendMode: dark ? "screen" : "normal",
+    filter: dark ? "brightness(1.1)" : "none"
+  }}
+/>
 </div>
           {/* Desktop Tabs */}
           <div className={`hidden md:flex items-center gap-1 p-1 rounded-xl border
