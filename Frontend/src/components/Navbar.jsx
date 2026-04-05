@@ -4,7 +4,7 @@ import {
   LayoutDashboard, ArrowLeftRight, Lightbulb,
   Sun, Moon, User, ShieldCheck, TrendingUp, ChevronDown
 } from "lucide-react";
-
+import logo from "../assets/logo.png";
 const tabs = [
   { id: "dashboard", label: "Dashboard", icon: LayoutDashboard },
   { id: "transactions", label: "Transactions", icon: ArrowLeftRight },
@@ -29,7 +29,7 @@ export default function Navbar() {
       <div className="max-w-7xl mx-auto px-5 sm:px-6">
         <div className="flex items-center justify-between h-[60px]">
 
-          {/* Logo */}
+          {/* Logo
           <div className="flex items-center gap-2.5 select-none">
             <div className="w-8 h-8 rounded-[9px] bg-emerald-500 flex items-center justify-center shadow-sm">
               <TrendingUp size={15} color="#fff" strokeWidth={2.2} />
@@ -40,8 +40,15 @@ export default function Navbar() {
               </span>
               <span className="w-[5px] h-[5px] rounded-full bg-emerald-500 mb-[2px]" />
             </div>
-          </div>
+          </div> */}
 
+  <div className="flex items-center gap-2 select-none">
+  <img
+    src={logo}
+    alt="FinTrack Logo"
+    className="h-15 md:h-15 w-auto object-contain"
+  />
+</div>
           {/* Desktop Tabs */}
           <div className={`hidden md:flex items-center gap-1 p-1 rounded-xl border
             ${dark
